@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+langchain-text-splitters
+langchain-community
+langchain-openai
+openai
+langchain-core
+python-dotenv
+faiss-cpu
